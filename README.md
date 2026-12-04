@@ -15,7 +15,7 @@ The goal of this lab is to:
 
 - Starter code in C++ and Rust to read and store molecules.
 - Helper functions
-- Docker environment with rdkit.
+- Container environment with rdkit.
 - Python script to create mol files: `scripts/smi_to_mol.py`
 
 ---
