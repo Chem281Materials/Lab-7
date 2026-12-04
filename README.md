@@ -45,9 +45,10 @@ obabel -imol files/mols/*.mol -O files/mols.mol2
 ### 2. **Complete the C++ functions**
 `filter_molecules`
 You should apply the following filters to the list of molecules to trim their size down from 80. Use the templated function `filter()` found in molecule.h to help you.
-    1. Only molecules with atoms <= 25 are allowed.
-    2. Only molecules with ALL single bonds are allowed.
-    3. Only molecules with more than 1 HBA and 1 HBD are allowed.
+
+1. Only molecules with atoms <= 25 are allowed.
+2. Only molecules with ALL single bonds are allowed.
+3. Only molecules with more than 1 HBA and 1 HBD are allowed.
 
 These filters are excluding molecules that are too large (lets pretend our active site is really small!), and contains molecules that have a lot of degrees of freedom. For 3) you will need to complete the following functions:
 
