@@ -1,3 +1,3 @@
 #!/bin/sh
 
-docker build -t msse/lab7 .
+podman build -t msse/lab7 .
